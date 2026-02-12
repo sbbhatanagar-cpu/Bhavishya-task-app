@@ -1,0 +1,14 @@
+▲ Next.js 16.1.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.37:3000
+
+✓ Starting...
+✓ Ready in 3.1s
+ GET / 200 in 2.1s (compile: 1109ms, render: 1023ms)
+⚠ Cross origin request detected from 192.168.1.37 to /_next/* resource. In a future major version of Next.js, you will need to explicitly configure "allowedDevOrigins" in next.config to allow this.
+Read more: https://nextjs.org/docs/app/api-reference/config/next-config-js/allowedDevOrigins
+ GET /dashboard 200 in 480ms (compile: 168ms, render: 313ms)
+ GET / 200 in 559ms (compile: 27ms, render: 532ms)
+ GET /login 200 in 574ms (compile: 364ms, render: 210ms)
+ GET / 200 in 110ms (compile: 13ms, render: 97ms)
+ GET /dashboard 200 in 116ms (compile: 9ms, render: 107ms)
